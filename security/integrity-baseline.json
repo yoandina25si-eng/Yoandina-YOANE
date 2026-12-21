@@ -1,0 +1,40 @@
+{
+    "created_at": "2026-12-21 12:58:22",
+    "files": {
+        "vendor/laravel/framework/src/Illuminate/Foundation/Application.php": {
+            "sha256": "7e5fc396934cea8a05cead95f60a2053eea94fde0abed6451a388c786aec1a3e",
+            "size": 47575,
+            "mtime": "2026-10-05 23:52:36"
+        },
+        "public/index.php": {
+            "sha256": "eba77cba39695b6bd091fe5211d481f7ebb2ce2d8d26230b5a609465d0a4aff9",
+            "size": 543,
+            "mtime": "2026-09-29 23:56:44"
+        },
+        "bootstrap/app.php": {
+            "sha256": "10833848e3b4c7bb38d8350f29aba7a896e5464079bad9f3481149abdac05d07",
+            "size": 883,
+            "mtime": "2026-12-21 09:28:20"
+        },
+        "bootstrap/providers.php": {
+            "sha256": "f720e185207a343d4c19fc99dbb317a4187efbcd7d38a303a695bbdd77ffb943",
+            "size": 89,
+            "mtime": "2026-11-23 15:05:22"
+        },
+        "artisan": {
+            "sha256": "f91a517c0c5d3a904c3f390933964a5e08ec1fc68146882730daac4aca4ffcec",
+            "size": 425,
+            "mtime": "2026-11-23 13:53:19"
+        },
+        "composer.json": {
+            "sha256": "db5a198e5888ffd79a2dc0b3eb2110ab6fc5c5a9e725b94a96d3b21733dd7647",
+            "size": 2716,
+            "mtime": "2026-12-21 09:23:57"
+        },
+        "composer.lock": {
+            "sha256": "f84edcd6a852396443ba2c66f6d08e2e08718e993794474bfded45dd9f647745",
+            "size": 324678,
+            "mtime": "2026-12-21 09:23:59"
+        }
+    }
+}

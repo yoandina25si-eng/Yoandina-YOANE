@@ -1,0 +1,2 @@
+@extends('layouts.app')
+@section('content')<div class="container py-5"><div class="hero"><p class="small text-uppercase muted">Area pelanggan</p><h1 style="font-family:Georgia,serif">Halo, {{ auth()->user()->name }}!</h1><p class="muted">Kamu login sebagai <strong>Pelanggan</strong>. Selamat berbelanja di Yoane.</p><a href="{{ route('katalog') }}" class="btn btn-rose">Mulai Belanja</a></div></div>@endsection
